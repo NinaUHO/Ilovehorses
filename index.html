@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hästar — Allt om hästar</title>
+  <meta name="description" content="En enkel och snygg webbplats om hästar: raser, skötsel, galleri och resurser.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">🐴 Hästar</a>
+      <nav class="nav" id="nav">
+        <a href="#about">Om hästar</a>
+        <a href="#breeds">Raser</a>
+        <a href="#care">Skötsel</a>
+        <a href="#gallery">Galleri</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+      <button id="menuToggle" aria-label="Meny">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Välkommen till Hästguiden</h1>
+        <p>Tips, rasinformation, skötselråd och vackra bilder för alla hästälskare.</p>
+        <div class="hero-actions">
+          <a href="#breeds" class="btn">Utforska raser</a>
+          <a href="#contact" class="btn btn-outline">Kontakta oss</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>Om hästar</h2>
+      <p>Hästen (Equus ferus caballus) är ett stort hovdjur som under tusentals år har varit en följeslagare till människan. Här hittar du grundläggande fakta, historia och användningsområden.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Historia</h3>
+          <p>Hästar domesticerades för transport, jordbruk och krigföring — idag är de ofta sällskapsdjur och idrottsaktörer.</p>
+        </article>
+        <article class="card">
+          <h3>Beteende</h3>
+          <p>Flyktdjur med social struktur — förstå hästens kroppsspråk för trygg hantering.</p>
+        </article>
+        <article class="card">
+          <h3>Mat & näring</h3>
+          <p>Hästar behöver grovfoder som hö, tillgång till friskt vatten och rätt mineraler beroende på aktivitet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="breeds" class="container section">
+      <h2>Populära raser</h2>
+      <div class="breeds-grid">
+        <div class="breed">
+          <img src="https://placehold.co/600x400?text=Arabiskt+fullblod" alt="Arabiskt fullblod">
+          <h4>Arabiskt fullblod</h4>
+          <p>Kända för uthållighet och intelligens. Ofta använd i distansritt.</p>
+        </div>
+        <div class="breed">
+          <img src="https://placehold.co/600x400?text=Fjordhäst" alt="Fjordhäst">
+          <h4>Fjordhäst</h4>
+          <p>Robust nordisk ras, populär för både fritid och arbete.</p>
+        </div>
+        <div class="breed">
+          <img src="https://placehold.co/600x400?text=Connemara" alt="Connemara">
+          <h4>Connemara</h4>
+          <p>Smidig ponnyras från Irland, bra hopp- och ridponny.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="care" class="container section">
+      <h2>Skötsel & vård</h2>
+      <ul class="care-list">
+        <li><strong>Daglig tillsyn:</strong> Kontrollera hovarna, vatten och allmänt tillstånd.</li>
+        <li><strong>Vaccinationer:</strong> Följ veterinärens schema för vaccination och avmaskning.</li>
+        <li><strong>Skoning:</strong> Regelbunden hovvård håller hästen frisk och bekväm.</li>
+        <li><strong>Motion:</strong> Anpassa träning efter hästens kondition och ålder.</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="container section">
+      <h2>Galleri</h2>
+      <div class="carousel" id="carousel">
+        <button class="carousel-btn prev" aria-label="Föregående">◀</button>
+        <div class="slides">
+          <img src="https://placehold.co/1200x600?text=Häst+1" alt="Häst 1">
+          <img src="https://placehold.co/1200x600?text=Häst+2" alt="Häst 2">
+          <img src="https://placehold.co/1200x600?text=Häst+3" alt="Häst 3">
+        </div>
+        <button class="carousel-btn next" aria-label="Nästa">▶</button>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Kontakt</h2>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Namn</label>
+        <input id="name" name="name" required>
+
+        <label for="email">E-post</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Meddelande</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Skicka</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hästar — Allt om hästar</p>
+      <p>Skapad med ❤️ för ridning och djurvård.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
